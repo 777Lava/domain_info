@@ -20,7 +20,7 @@
 Склонировать репозиторий:
 
 ```bash
-git clone <ссылка-на-репозиторий>
+git clone git@github.com:777Lava/domain_info.git
 cd domain_info
 ```
 
